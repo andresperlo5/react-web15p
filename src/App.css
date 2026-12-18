@@ -1,0 +1,8 @@
+.card img {
+  height: 40vh;
+  object-fit: cover;
+}
+
+.img-logo img {
+  width: 100px;
+}
