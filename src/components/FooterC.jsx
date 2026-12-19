@@ -1,7 +1,7 @@
 const FooterC = () => {
   return (
     <>
-      <section className="d-flex justify-content-between align-items-center p-5 bg-1 mt-12">
+      <section className="d-flex flex-wrap justify-content-between align-items-center p-5 bg-1 mt-12">
         <div className="img-logo">
           <img
             src="https://static.vecteezy.com/system/resources/thumbnails/070/808/869/small/angry-yellow-duck-mascot-logo-on-shield-emblem-free-png.png"

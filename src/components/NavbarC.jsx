@@ -35,7 +35,7 @@ const NavbarC = () => {
                 aria-label="Close"
               ></button>
             </div>
-            <div className="drawer-body mb-2 md:mb-0">
+            <div className="md:drawer-body mb-2 md:mb-0">
               <ul className="nav navbar-nav ms-auto">
                 <li className="nav-item">
                   <a className="nav-link active" aria-current="page" href="#">
